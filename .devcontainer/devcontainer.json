@@ -1,0 +1,25 @@
+{
+  "name": "Python Teaching Container",
+  "settings": {
+    "markdown.preview.security.level": "allow-insecure-local-content",
+    "extensions.ignoreRecommendations": true,
+    "git.enableSmartCommit": true,
+    "git.confirmSync": false,
+    "git.postCommitCommand": "sync",
+    "git.autofetch": true,
+    "githubPullRequests.createOnPublishBranch": "never",
+    "git.useEditorAsCommitInput": false,
+    "git.rebaseWhenSync": true,
+    "terminal.integrated.ignoreProcessKeybindingWarnings": true,
+    "files.exclude": {
+      "**/.devcontainer": true,
+      ".gitignore": true
+    }
+  },
+  "extensions": [
+    "ms-python.python",
+    "searking.preview-vscode",
+    "ms-toolsai.jupyter"
+  ],
+  "postCreateCommand": "pip install pandas matplotlib yfinance mplfinance scipy"
+}
